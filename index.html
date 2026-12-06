@@ -1,0 +1,2071 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Latihan Soal ASAS 1 - PAI & Budi Pekerti Kelas VI SD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #FF6B35;
+    --primary-dark: #E85A24;
+    --secondary: #00A896;
+    --secondary-dark: #028090;
+    --accent: #FFD166;
+    --purple: #7209B7;
+    --blue: #3A86FF;
+    --bg-gradient: linear-gradient(135deg, #FFF3B0 0%, #FFE5D9 50%, #D8F3DC 100%);
+    --card-bg: #FFFFFF;
+    --text-dark: #1D3557;
+    --text-muted: #5C6B73;
+    --correct-bg: #D8F3DC;
+    --correct-border: #2D6A4F;
+    --correct-text: #1B4332;
+    --wrong-bg: #FFE5EC;
+    --wrong-border: #D90429;
+    --wrong-text: #8D0801;
+    --shadow: 0 10px 25px rgba(29, 53, 87, 0.12);
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    background: var(--bg-gradient);
+    background-attachment: fixed;
+    color: var(--text-dark);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .arabic {
+    font-family: 'Amiri', serif;
+    font-size: 1.55rem;
+    line-height: 2.1;
+    direction: rtl;
+    text-align: right;
+    color: #0F2942;
+    background: #F8F9FA;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border-right: 4px solid var(--secondary);
+    margin: 8px 0;
+  }
+
+  .app-container {
+    width: 100%;
+    max-width: 680px;
+    padding: 14px;
+    padding-bottom: 90px;
+  }
+
+  /* Header Banner */
+  .hero-header {
+    background: linear-gradient(135deg, #FF6B35 0%, #F7931E 50%, #FFB703 100%);
+    color: white;
+    border-radius: 22px;
+    padding: 18px 16px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+    border: 3px solid #FFFFFF;
+    margin-bottom: 16px;
+  }
+
+  .hero-header::before {
+    content: "★";
+    position: absolute;
+    top: -10px;
+    left: 12px;
+    font-size: 3.5rem;
+    opacity: 0.18;
+  }
+
+  .hero-header::after {
+    content: "☪";
+    position: absolute;
+    bottom: -12px;
+    right: 14px;
+    font-size: 4rem;
+    opacity: 0.18;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(4px);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+
+  .hero-header h1 {
+    margin: 2px 0;
+    font-size: 1.25rem;
+    font-weight: 900;
+    line-height: 1.25;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.18);
+  }
+
+  .hero-sub {
+    margin-top: 6px;
+    font-size: 0.92rem;
+    font-weight: 800;
+    background: #1D3557;
+    color: #FFD166;
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 12px;
+  }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 22px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    border: 2px solid rgba(255,255,255,0.9);
+    margin-bottom: 16px;
+    animation: fadeIn 0.35s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Start Form */
+  .welcome-title {
+    font-size: 1.2rem;
+    font-weight: 900;
+    color: var(--purple);
+    margin: 0 0 6px 0;
+    text-align: center;
+  }
+
+  .welcome-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-bottom: 18px;
+  }
+
+  .info-pills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .pill {
+    background: #F0F7FF;
+    border: 2px solid #BDE0FE;
+    border-radius: 14px;
+    padding: 10px 6px;
+    text-align: center;
+  }
+
+  .pill strong {
+    display: block;
+    font-size: 1.05rem;
+    color: var(--blue);
+    font-weight: 900;
+  }
+
+  .pill span {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  .form-group {
+    margin-bottom: 14px;
+  }
+
+  .form-group label {
+    display: block;
+    font-weight: 800;
+    font-size: 0.92rem;
+    margin-bottom: 6px;
+    color: var(--text-dark);
+  }
+
+  .form-control {
+    width: 100%;
+    padding: 13px 15px;
+    border-radius: 14px;
+    border: 2px solid #CBD5E1;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    transition: all 0.2s;
+    background: #F8FAFC;
+  }
+
+  .form-control:focus {
+    outline: none;
+    border-color: var(--secondary);
+    background: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(0, 168, 150, 0.15);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: none;
+    border-radius: 16px;
+    padding: 14px 20px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    font-weight: 900;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s, background 0.2s;
+    text-decoration: none;
+  }
+
+  .btn:active {
+    transform: scale(0.97);
+  }
+
+  .btn-start {
+    width: 100%;
+    background: linear-gradient(135deg, #00A896 0%, #02C39A 100%);
+    color: white;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 0 #028090;
+    margin-top: 6px;
+  }
+
+  /* Quiz Top Status Bar */
+  .status-bar {
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 12px 14px;
+    box-shadow: 0 6px 16px rgba(29,53,87,0.08);
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    border: 2px solid #FFE5D9;
+  }
+
+  .student-badge {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .student-badge small {
+    color: var(--secondary-dark);
+    font-weight: 800;
+  }
+
+  .timer-box {
+    background: linear-gradient(135deg, #7209B7, #B5179E);
+    color: #FFFFFF;
+    padding: 7px 14px;
+    border-radius: 14px;
+    font-weight: 900;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 4px 10px rgba(114, 9, 183, 0.25);
+  }
+
+  .timer-box.warning {
+    background: linear-gradient(135deg, #D90429, #EF233C);
+    animation: pulse 1s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.04); }
+  }
+
+  /* Progress & Question Map */
+  .progress-wrap {
+    width: 100%;
+    margin-top: 4px;
+  }
+
+  .progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+  }
+
+  .progress-track {
+    width: 100%;
+    height: 10px;
+    background: #E2E8F0;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #FF6B35, #FFD166, #00A896);
+    width: 2.5%;
+    border-radius: 999px;
+    transition: width 0.3s ease;
+  }
+
+  /* Question Map Drawer */
+  .map-toggle-btn {
+    background: #EEF2FF;
+    color: #3730A3;
+    border: 2px solid #C7D2FE;
+    border-radius: 12px;
+    padding: 6px 12px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  .question-map {
+    display: none;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 6px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 2px dashed #E2E8F0;
+    width: 100%;
+  }
+
+  .question-map.open {
+    display: grid;
+  }
+
+  .q-num-btn {
+    aspect-ratio: 1;
+    border-radius: 10px;
+    border: 2px solid #CBD5E1;
+    background: #F8FAFC;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 0.82rem;
+    color: var(--text-dark);
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .q-num-btn.active {
+    border-color: var(--blue);
+    background: var(--blue);
+    color: white;
+    transform: scale(1.06);
+  }
+
+  .q-num-btn.answered-correct {
+    background: #2D6A4F;
+    border-color: #1B4332;
+    color: white;
+  }
+
+  .q-num-btn.answered-wrong {
+    background: #D90429;
+    border-color: #8D0801;
+    color: white;
+  }
+
+  .q-num-btn.answered-filled {
+    background: #00A896;
+    border-color: #028090;
+    color: white;
+  }
+
+  /* Question Meta Tags */
+  .q-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .tag {
+    font-size: 0.74rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  .tag-num {
+    background: #1D3557;
+    color: #FFD166;
+  }
+
+  .tag-type {
+    background: #E0F2FE;
+    color: #0369A1;
+  }
+
+  .tag-elem {
+    background: #FEF3C7;
+    color: #B45309;
+  }
+
+  .tag-level {
+    background: #F3E8FF;
+    color: #6B21A8;
+  }
+
+  .question-text {
+    font-size: 1.06rem;
+    font-weight: 800;
+    line-height: 1.55;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+  }
+
+  /* Multiple Choice Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .option-btn {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    text-align: left;
+    background: #F8FAFC;
+    border: 2.5px solid #CBD5E1;
+    border-radius: 16px;
+    padding: 13px 14px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+
+  .option-btn:hover {
+    border-color: var(--blue);
+    background: #EFF6FF;
+  }
+
+  .option-letter {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: #E2E8F0;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.95rem;
+  }
+
+  .option-btn.selected {
+    border-color: var(--blue);
+    background: #DBEAFE;
+  }
+
+  .option-btn.selected .option-letter {
+    background: var(--blue);
+    color: white;
+  }
+
+  .option-btn.correct {
+    border-color: var(--correct-border);
+    background: var(--correct-bg);
+    color: var(--correct-text);
+  }
+
+  .option-btn.correct .option-letter {
+    background: var(--correct-border);
+    color: white;
+  }
+
+  .option-btn.wrong {
+    border-color: var(--wrong-border);
+    background: var(--wrong-bg);
+    color: var(--wrong-text);
+  }
+
+  .option-btn.wrong .option-letter {
+    background: var(--wrong-border);
+    color: white;
+  }
+
+  /* Short Answer & Essay Inputs */
+  .input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .sub-input-group {
+    background: #F8FAFC;
+    border: 2px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 12px;
+  }
+
+  .sub-input-label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--purple);
+    margin-bottom: 6px;
+  }
+
+  .text-answer-input, .essay-answer-input {
+    width: 100%;
+    border: 2px solid #CBD5E1;
+    border-radius: 12px;
+    padding: 11px 13px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    background: #FFFFFF;
+  }
+
+  .text-answer-input.arabic-input {
+    font-family: 'Amiri', serif;
+    font-size: 1.5rem;
+    direction: rtl;
+    text-align: right;
+  }
+
+  .essay-answer-input {
+    min-height: 76px;
+    resize: vertical;
+  }
+
+  .text-answer-input:focus, .essay-answer-input:focus {
+    outline: none;
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(0, 168, 150, 0.15);
+  }
+
+  /* Arabic Helper Keyboard */
+  .arabic-keyboard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+    direction: rtl;
+  }
+
+  .arab-key {
+    font-family: 'Amiri', serif;
+    font-size: 1.3rem;
+    padding: 4px 10px;
+    border-radius: 8px;
+    border: 1.5px solid #CBD5E1;
+    background: #FFFBEB;
+    cursor: pointer;
+    font-weight: 700;
+  }
+
+  .arab-key:active {
+    background: #FDE68A;
+  }
+
+  .btn-check-answer {
+    background: linear-gradient(135deg, #3A86FF, #4361EE);
+    color: white;
+    box-shadow: 0 5px 0 #274C77;
+    width: 100%;
+    margin-top: 4px;
+  }
+
+  /* Instant Feedback Box */
+  .feedback-banner {
+    margin-top: 16px;
+    border-radius: 16px;
+    padding: 14px 16px;
+    display: none;
+    animation: popIn 0.28s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+
+  @keyframes popIn {
+    from { opacity: 0; transform: scale(0.92); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .feedback-banner.show {
+    display: block;
+  }
+
+  .feedback-banner.is-correct {
+    background: var(--correct-bg);
+    border: 2.5px solid var(--correct-border);
+    color: var(--correct-text);
+  }
+
+  .feedback-banner.is-wrong {
+    background: var(--wrong-bg);
+    border: 2.5px solid var(--wrong-border);
+    color: var(--wrong-text);
+  }
+
+  .feedback-title {
+    font-size: 1.15rem;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+
+  .feedback-detail {
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+
+  /* Bottom Fixed Navigation */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-top: 2px solid #FFE5D9;
+    padding: 10px 14px;
+    display: none;
+    justify-content: center;
+    z-index: 50;
+  }
+
+  .bottom-nav.show {
+    display: flex;
+  }
+
+  .bottom-nav-inner {
+    width: 100%;
+    max-width: 680px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 8px;
+  }
+
+  .btn-prev {
+    background: #E2E8F0;
+    color: #1E293B;
+    padding: 12px 10px;
+    font-size: 0.92rem;
+  }
+
+  .btn-next {
+    background: linear-gradient(135deg, #FF6B35, #F7931E);
+    color: white;
+    padding: 12px 10px;
+    font-size: 0.92rem;
+  }
+
+  .btn-submit {
+    background: linear-gradient(135deg, #00A896, #028090);
+    color: white;
+    padding: 12px 10px;
+    font-size: 0.92rem;
+  }
+
+  /* Modal Dialog */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(29, 53, 87, 0.65);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    z-index: 100;
+  }
+
+  .modal-overlay.show {
+    display: flex;
+  }
+
+  .modal-box {
+    background: white;
+    border-radius: 24px;
+    padding: 24px 20px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    border: 3px solid #FFD166;
+    animation: popIn 0.25s ease;
+  }
+
+  .modal-icon {
+    font-size: 3rem;
+    margin-bottom: 8px;
+  }
+
+  .modal-title {
+    font-size: 1.22rem;
+    font-weight: 900;
+    color: var(--text-dark);
+    margin: 0 0 8px 0;
+  }
+
+  .modal-desc {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+
+  .modal-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .btn-recheck {
+    background: #FFF3B0;
+    color: #7F4F24;
+    border: 2px solid #FFD166;
+    padding: 12px 10px;
+    font-size: 0.9rem;
+  }
+
+  .btn-confirm {
+    background: linear-gradient(135deg, #00A896, #02C39A);
+    color: white;
+    padding: 12px 10px;
+    font-size: 0.9rem;
+  }
+
+  /* Result Screen */
+  .score-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #FF6B35, #FFD166);
+    margin: 10px auto 16px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border: 6px solid #FFF;
+    box-shadow: 0 10px 25px rgba(255, 107, 53, 0.35);
+  }
+
+  .score-circle span {
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .score-circle strong {
+    font-size: 2.7rem;
+    font-weight: 900;
+    line-height: 1;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  }
+
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 16px 0;
+  }
+
+  .stat-card {
+    border-radius: 14px;
+    padding: 12px 8px;
+    text-align: center;
+    font-weight: 800;
+  }
+
+  .stat-card.benar {
+    background: #D8F3DC;
+    color: #1B4332;
+    border: 2px solid #52B788;
+  }
+
+  .stat-card.salah {
+    background: #FFE5EC;
+    color: #8D0801;
+    border: 2px solid #FF4D6D;
+  }
+
+  .stat-card.total {
+    background: #E0F2FE;
+    color: #075985;
+    border: 2px solid #38BDF8;
+  }
+
+  .stat-card strong {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 900;
+  }
+
+  .review-list {
+    margin-top: 18px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .review-item {
+    border-radius: 14px;
+    padding: 12px;
+    border: 2px solid #E2E8F0;
+    background: #F8FAFC;
+    font-size: 0.88rem;
+  }
+
+  .review-item.ok {
+    border-color: #52B788;
+    background: #F0FDF4;
+  }
+
+  .review-item.no {
+    border-color: #FF4D6D;
+    background: #FFF1F2;
+  }
+
+  .hidden {
+    display: none !important;
+  }
+</style>
+</head>
+<body>
+
+<div class="app-container">
+  <!-- HEADLINE -->
+  <header class="hero-header">
+    <div class="hero-badge">Asesmen Sumatif Akhir Semester 1 • TA 2026/2027</div>
+    <h1>APLIKASI SEDERHANA<br>LATIHAN SOAL ASAS 1<br>SEKOLAH DASAR</h1>
+    <div class="hero-sub">Kelas : VI (Enam) • PAI &amp; Budi Pekerti</div>
+  </header>
+
+  <!-- SCREEN 1: IDENTITAS SISWA -->
+  <section id="start-screen" class="card">
+    <h2 class="welcome-title">Assalamu'alaikum, Selamat Belajar! 🌟</h2>
+    <p class="welcome-desc">Latihan soal ini disusun lengkap sesuai Kisi-Kisi ASAS 1 Kurikulum Merdeka Kelas VI SD (40 Soal).</p>
+
+    <div class="info-pills">
+      <div class="pill">
+        <strong>40 Soal</strong>
+        <span>20 PG • 15 Isian • 5 Uraian</span>
+      </div>
+      <div class="pill">
+        <strong>120 Menit</strong>
+        <span>Waktu Mundur</span>
+      </div>
+      <div class="pill">
+        <strong>Skor Otomatis</strong>
+        <span>Cek Benar/Salah</span>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="student-name">Nama Lengkap :</label>
+      <input type="text" id="student-name" class="form-control" placeholder="Ketik nama lengkapmu di sini..." autocomplete="off">
+    </div>
+
+    <div class="form-group">
+      <label for="student-class">Kelas :</label>
+      <input type="text" id="student-class" class="form-control" value="VI (Enam)" placeholder="Contoh: VI A / VI B">
+    </div>
+
+    <button type="button" class="btn btn-start" onclick="startQuiz()">
+      🚀 Mulai Mengerjakan Soal
+    </button>
+  </section>
+
+  <!-- SCREEN 2: AREA PENGERJAAN SOAL -->
+  <section id="quiz-screen" class="hidden">
+    <div class="status-bar">
+      <div class="student-badge">
+        <span id="display-name">Siswa</span>
+        <small id="display-class">Kelas : VI</small>
+      </div>
+
+      <div id="timer-box" class="timer-box">
+        ⏳ <span id="timer-text">02:00:00</span>
+      </div>
+
+      <button type="button" class="map-toggle-btn" onclick="toggleQuestionMap()">
+        🔢 Nomor Soal
+      </button>
+
+      <div class="progress-wrap">
+        <div class="progress-info">
+          <span id="progress-label">Soal 1 dari 40</span>
+          <span id="answered-count">Terjawab: 0/40</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="question-map" class="question-map"></div>
+    </div>
+
+    <div class="card">
+      <div class="q-tags" id="q-tags"></div>
+      <div id="q-content"></div>
+
+      <div id="feedback-banner" class="feedback-banner">
+        <div class="feedback-title" id="feedback-title"></div>
+        <div class="feedback-detail" id="feedback-detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: HASIL AKHIR -->
+  <section id="result-screen" class="card hidden" style="text-align:center;">
+    <div class="hero-badge" style="background:#EEF2FF; color:#3730A3;">Hasil Evaluasi ASAS 1</div>
+    <h2 id="result-student-name" style="margin:6px 0 2px 0; font-size:1.25rem; font-weight:900;"></h2>
+    <p id="result-student-class" style="margin:0 0 10px 0; color:var(--secondary-dark); font-weight:800;"></p>
+
+    <div class="score-circle">
+      <span>Nilai Akhir</span>
+      <strong id="final-score">0</strong>
+    </div>
+
+    <p id="result-predicate" style="font-size:1.05rem; font-weight:900; color:var(--purple); margin:6px 0;"></p>
+
+    <div class="result-grid">
+      <div class="stat-card benar">
+        <strong id="stat-benar">0</strong>
+        <span>Jawaban Benar</span>
+      </div>
+      <div class="stat-card salah">
+        <strong id="stat-salah">0</strong>
+        <span>Jawaban Salah</span>
+      </div>
+      <div class="stat-card total">
+        <strong>40</strong>
+        <span>Total Soal</span>
+      </div>
+    </div>
+
+    <div style="display:flex; gap:10px; margin-top:14px;">
+      <button type="button" class="btn btn-next" style="flex:1;" onclick="toggleReview()">📋 Lihat Pembahasan</button>
+      <button type="button" class="btn btn-submit" style="flex:1;" onclick="restartQuiz()">🔄 Ulangi Latihan</button>
+    </div>
+
+    <div id="review-container" class="review-list hidden"></div>
+  </section>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<div id="bottom-nav" class="bottom-nav">
+  <div class="bottom-nav-inner">
+    <button type="button" class="btn btn-prev" id="btn-prev" onclick="prevQuestion()">⬅️ Sebelumnya</button>
+    <button type="button" class="btn btn-submit" onclick="openConfirmModal()">✅ Selesai</button>
+    <button type="button" class="btn btn-next" id="btn-next" onclick="nextQuestion()">Berikutnya ➡️</button>
+  </div>
+</div>
+
+<!-- MODAL KONFIRMASI PENGUMPULAN -->
+<div id="confirm-modal" class="modal-overlay">
+  <div class="modal-box">
+    <div class="modal-icon">🤔</div>
+    <h3 class="modal-title">Apakah anda yakin akan mengumpulkan jawaban?</h3>
+    <p class="modal-desc" id="modal-unanswered-info">Pastikan semua soal sudah diperiksa dengan teliti sebelum dikumpulkan.</p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-recheck" onclick="closeConfirmModal()">🔍 Teliti Jawaban Lagi</button>
+      <button type="button" class="btn btn-confirm" onclick="submitQuiz()">✅ Yakin</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ================= SOUND GENERATOR (WEB AUDIO API) =================
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let audioCtx = null;
+
+function initAudio() {
+  if (!audioCtx) {
+    audioCtx = new AudioCtx();
+  }
+  if (audioCtx.state === 'suspended') {
+    audioCtx.resume();
+  }
+}
+
+function playCorrectSound() {
+  try {
+    initAudio();
+    const now = audioCtx.currentTime;
+    const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
+    notes.forEach((freq, idx) => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, now + idx * 0.09);
+      gain.gain.setValueAtTime(0.001, now + idx * 0.09);
+      gain.gain.exponentialRampToValueAtTime(0.22, now + idx * 0.09 + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.09 + 0.28);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now + idx * 0.09);
+      osc.stop(now + idx * 0.09 + 0.3);
+    });
+  } catch (e) {}
+}
+
+function playWrongSound() {
+  try {
+    initAudio();
+    const now = audioCtx.currentTime;
+    const notes = [311.13, 233.08]; // Eb4 -> Bb3
+    notes.forEach((freq, idx) => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(freq, now + idx * 0.16);
+      gain.gain.setValueAtTime(0.001, now + idx * 0.16);
+      gain.gain.exponentialRampToValueAtTime(0.16, now + idx * 0.16 + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.16 + 0.25);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now + idx * 0.16);
+      osc.stop(now + idx * 0.16 + 0.27);
+    });
+  } catch (e) {}
+}
+
+// ================= BANK 40 SOAL SESUAI KISI-KISI =================
+const questions = [
+  // --- PILIHAN GANDA (1 - 20) ---
+  {
+    no: 1,
+    type: "PG",
+    element: "Al-Qur'an dan Hadis",
+    level: "L2",
+    question: "Allah Swt. bersumpah dengan waktu pagi pada ayat pertama Q.S. Ad-Duhā. Kata <i>Ad-Duhā</i> memiliki makna waktu ketika ....",
+    options: [
+      "matahari mulai terbenam di ufuk barat",
+      "matahari mulai naik sepenggalah di pagi hari",
+      "malam hari yang sunyi dan gelap gulita",
+      "fajar menyingsing sebelum terbit matahari"
+    ],
+    answer: 1,
+    explanation: "Ad-Duhā artinya waktu pagi ketika matahari mulai naik sepenggalah (sekitar pukul 07.00 hingga menjelang zuhur)."
+  },
+  {
+    no: 2,
+    type: "PG",
+    element: "Al-Qur'an dan Hadis",
+    level: "L1",
+    question: "Perhatikan ayat Q.S. Ad-Duhā berikut:<div class='arabic'>وَالَّيْلِ إِذَا سَجَىٰ</div>Ayat yang tepat sebelum lafal ayat di atas adalah ....",
+    options: [
+      "<span class='arabic' style='display:inline-block;padding:2px 8px;font-size:1.25rem;'>وَالضُّحَىٰ</span>",
+      "<span class='arabic' style='display:inline-block;padding:2px 8px;font-size:1.25rem;'>مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ</span>",
+      "<span class='arabic' style='display:inline-block;padding:2px 8px;font-size:1.25rem;'>وَلَلْآخِرَةُ خَيْرٌ لَّكَ مِنَ الْأُولَىٰ</span>",
+      "<span class='arabic' style='display:inline-block;padding:2px 8px;font-size:1.25rem;'>أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ</span>"
+    ],
+    answer: 0,
+    explanation: "Lafal 'Wallaili idzā sajā' adalah ayat ke-2 Q.S. Ad-Duhā, sehingga ayat sebelumnya (ayat ke-1) adalah 'Wad-duhā'."
+  },
+  {
+    no: 3,
+    type: "PG",
+    element: "Al-Qur'an dan Hadis",
+    level: "L1",
+    question: "Salah satu pesan pokok Q.S. Ad-Duhā adalah larangan berbuat sewenang-wenang dan membentak anak yatim. Ayat yang sesuai dengan pesan pokok tersebut adalah ....",
+    options: [
+      "<span class='arabic' style='display:inline-block;padding:2px 8px;font-size:1.25rem;'>فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ</span>",
+      "<span class='arabic' style='display:inline-block;padding:2px 8px;font-size:1.25rem;'>وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ</span>",
+      "<span class='arabic' style='display:inline-block;padding:2px 8px;font-size:1.25rem;'>وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ</span>",
+      "<span class='arabic' style='display:inline-block;padding:2px 8px;font-size:1.25rem;'>وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ</span>"
+    ],
+    answer: 0,
+    explanation: "Ayat ke-9 'Fa ammal-yatīma falā taqhar' berarti: 'Maka terhadap anak yatim janganlah engkau berlaku sewenang-wenang'."
+  },
+  {
+    no: 4,
+    type: "PG",
+    element: "Al-Qur'an dan Hadis",
+    level: "L1",
+    question: "Perhatikan ayat ke-11 Q.S. Ad-Duhā berikut:<div class='arabic'>وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ</div>Isi kandungan dari ayat tersebut adalah perintah Allah Swt. agar kita senantiasa ....",
+    options: [
+      "menyantuni orang-orang yang meminta-minta",
+      "menyebut-nyebut dan mensyukuri nikmat pemberian Allah Swt.",
+      "melindungi anak yatim dari perbuatan jahat",
+      "bersabar ketika mendapat ujian berat"
+    ],
+    answer: 1,
+    explanation: "Ayat ke-11 Q.S. Ad-Duhā memerintahkan umat Islam untuk mensyukuri dan menceritakan nikmat yang telah diberikan Allah Swt."
+  },
+  {
+    no: 5,
+    type: "PG",
+    element: "Akidah",
+    level: "L2",
+    question: "Allah Swt. memiliki Asmaul Husna <i>Al-Ghaffār</i>. Makna yang tepat dari Asmaul Husna <i>Al-Ghaffār</i> adalah Allah Maha ....",
+    options: [
+      "Memaafkan segala kesalahan hamba-Nya dengan menghapus jejak dosanya",
+      "Pengampun yang menutupi dosa hamba-Nya berkali-kali",
+      "Tunggal dan tidak ada sekutu bagi-Nya",
+      "Dibutuhkan oleh seluruh makhluk-Nya"
+    ],
+    answer: 1,
+    explanation: "Al-Ghaffār berarti Allah Maha Pengampun yang senantiasa menutupi aib dan dosa hamba-Nya yang bertobat."
+  },
+  {
+    no: 6,
+    type: "PG",
+    element: "Akidah",
+    level: "L2",
+    question: "Setiap menghadapi kesulitan belajar maupun musibah, Farhan selalu berdoa dan memohon pertolongan hanya kepada Allah Swt. karena ia yakin hanya Allah tempat bergantung seluruh makhluk. Perilaku Farhan meneladani Asmaul Husna ....",
+    options: [
+      "Al-Wāhid",
+      "Al-‘Afuw",
+      "As-Samad",
+      "Al-Ghaffār"
+    ],
+    answer: 2,
+    explanation: "As-Samad berarti Allah Maha Dibutuhkan / tempat bergantung segala sesuatu."
+  },
+  {
+    no: 7,
+    type: "PG",
+    element: "Akidah",
+    level: "L1",
+    question: "Asmaul Husna yang memiliki arti bahwa Allah Swt. Maha Tunggal atau Maha Esa dan tidak beranak maupun diperanakkan adalah ....",
+    options: [
+      "Al-Wāhid",
+      "As-Samad",
+      "Al-Ghaffār",
+      "Al-‘Afuw"
+    ],
+    answer: 0,
+    explanation: "Al-Wāhid artinya Yang Maha Tunggal / Maha Esa."
+  },
+  {
+    no: 8,
+    type: "PG",
+    element: "Akidah",
+    level: "L2",
+    question: "Aisyah tidak pernah menyimpan rasa benci kepada teman yang tidak sengaja merusak bukunya. Ia langsung memaafkan dan melupakan kesalahan temannya tersebut. Sikap Aisyah mencerminkan pengamalan Asmaul Husna ....",
+    options: [
+      "Al-Wāhid",
+      "As-Samad",
+      "Al-‘Afuw",
+      "Al-Quddūs"
+    ],
+    answer: 2,
+    explanation: "Al-‘Afuw artinya Allah Maha Pemaaf yang menghapus kesalahan hingga tak berbekas."
+  },
+  {
+    no: 9,
+    type: "PG",
+    element: "Akhlak",
+    level: "L2",
+    question: "Saat bermain sepak bola di halaman sekolah, Riko tidak sengaja menendang bola hingga mengenai kaki Dika. Riko segera menghampiri Dika dan meminta maaf. Sikap yang tepat dilakukan oleh Dika adalah ....",
+    options: [
+      "membalas menendang bola ke arah Riko",
+      "memarahi Riko di depan teman-temannya",
+      "memaafkan Riko dengan ikhlas dan melanjutkan bermain",
+      "mendiamkan Riko selama satu minggu"
+    ],
+    answer: 2,
+    explanation: "Sikap terpuji ketika ada teman meminta maaf adalah segera memaafkannya dengan tulus dan ikhlas."
+  },
+  {
+    no: 10,
+    type: "PG",
+    element: "Akhlak",
+    level: "L3",
+    question: "Seseorang yang gemar menyimpan dendam dan enggan memaafkan kesalahan orang lain akan mengalami dampak buruk dalam hidupnya, yaitu ....",
+    options: [
+      "hati menjadi gelisah, sempit, dan memutus tali silaturahmi",
+      "disegani dan ditakuti oleh semua teman di sekolah",
+      "mendapatkan ketenangan batin karena merasa lebih unggul",
+      "terhindar dari segala permasalahan sosial"
+    ],
+    answer: 0,
+    explanation: "Menyimpan dendam membuat hati tidak tenang, menimbulkan permusuhan, dan memutus tali persaudaraan."
+  },
+  {
+    no: 11,
+    type: "PG",
+    element: "Akhlak",
+    level: "L2",
+    question: "Nabila meminjam pensil warna milik Siti, namun tanpa sengaja salah satu pensilnya patah. Sikap terpuji yang harus dilakukan Nabila adalah ....",
+    options: [
+      "menyembunyikan pensil yang patah di dalam tas Siti",
+      "mengakui kesalahan dengan jujur, meminta maaf, dan menggantinya",
+      "menyalahkan teman lain yang duduk di dekatnya",
+      "pura-pura tidak tahu saat mengembalikan kotak pensil"
+    ],
+    answer: 1,
+    explanation: "Adab menyatakan penyesalan yang baik adalah berani mengakui kesalahan, meminta maaf, dan bertanggung jawab."
+  },
+  {
+    no: 12,
+    type: "PG",
+    element: "Akhlak",
+    level: "L2",
+    question: "Zaki telah memaafkan kesalahan adiknya yang menumpahkan air minum di atas buku gambarnya. Tindakan Zaki yang mencerminkan ketulusan dalam memaafkan adalah ....",
+    options: [
+      "sering mengungkit kejadian tersebut saat adiknya berbuat salah lagi",
+      "memaafkan di mulut saja tetapi wajahnya tetap cemberut",
+      "tidak mengungkit kesalahan tersebut dan tetap menyayangi adiknya",
+      "meminta syarat hadiah agar mau memaafkan adiknya"
+    ],
+    answer: 2,
+    explanation: "Ketulusan memaafkan ditunjukkan dengan ikhlas tanpa mengungkit-ungkit kesalahan di masa lalu."
+  },
+  {
+    no: 13,
+    type: "PG",
+    element: "Fiqih",
+    level: "L2",
+    question: "Dalam ajaran Islam, segala sesuatu yang diperbolehkan oleh syariat Allah Swt. untuk dikonsumsi, digunakan, atau dikerjakan disebut ....",
+    options: [
+      "haram",
+      "makruh",
+      "halal",
+      "syubhat"
+    ],
+    answer: 2,
+    explanation: "Halal adalah segala sesuatu yang dibolehkan oleh syariat Islam untuk dikonsumsi atau dilakukan."
+  },
+  {
+    no: 14,
+    type: "PG",
+    element: "Fiqih",
+    level: "L2",
+    question: "Ibu selalu memilih sayuran segar, bersih, dan bergizi untuk dimasak bagi keluarga di rumah. Makanan yang bersih, sehat, bergizi, dan tidak membahayakan tubuh disebut makanan yang ....",
+    options: [
+      "tayib",
+      "mewah",
+      "mahal",
+      "haram"
+    ],
+    answer: 0,
+    explanation: "Tayib artinya baik, sehat, bersih, bergizi, dan bermanfaat bagi kesehatan tubuh."
+  },
+  {
+    no: 15,
+    type: "PG",
+    element: "Fiqih",
+    level: "L2",
+    question: "Saat berbelanja makanan ringan di minimarket, Salman melihat kemasan jajanan impor yang belum memiliki label halal dan komposisinya meragukan. Tindakan tepat yang harus dilakukan Salman adalah ....",
+    options: [
+      "tetap membelinya karena kemasannya terlihat menarik",
+      "mengurungkan niat membeli dan memilih produk yang berlabel halal",
+      "membelinya untuk diberikan kepada teman sebangkunya",
+      "mencicipinya sedikit terlebih dahulu sebelum membayar"
+    ],
+    answer: 1,
+    explanation: "Umat Islam diperintahkan meninggalkan sesuatu yang meragukan (syubhat) dan memilih makanan yang jelas kehalalannya."
+  },
+  {
+    no: 16,
+    type: "PG",
+    element: "Fiqih",
+    level: "L1",
+    question: "Lembaga di Indonesia yang memiliki kewenangan menetapkan fatwa kehalalan suatu produk makanan, minuman, dan obat-obatan adalah ....",
+    options: [
+      "Kementerian Perdagangan",
+      "Majelis Ulama Indonesia (MUI)",
+      "Badan Pusat Statistik (BPS)",
+      "Kementerian Pariwisata"
+    ],
+    answer: 1,
+    explanation: "Majelis Ulama Indonesia (MUI) berwenang menetapkan fatwa kehalalan produk di Indonesia."
+  },
+  {
+    no: 17,
+    type: "PG",
+    element: "Sejarah Peradaban Islam",
+    level: "L2",
+    question: "Khalifah pertama setelah wafatnya Rasulullah saw. yang mendapat gelar <i>As-Siddīq</i> karena selalu membenarkan perkataan dan peristiwa Isra Mikraj Nabi Muhammad saw. adalah ....",
+    options: [
+      "Umar bin Khattab",
+      "Usman bin Affan",
+      "Abu Bakar",
+      "Ali bin Abi Thalib"
+    ],
+    answer: 2,
+    explanation: "Abu Bakar mendapat gelar As-Siddīq karena langsung membenarkan peristiwa Isra Mikraj Nabi Muhammad saw."
+  },
+  {
+    no: 18,
+    type: "PG",
+    element: "Sejarah Peradaban Islam",
+    level: "L1",
+    question: "Pengumpulan mushaf Al-Qur'an pertama kali dilakukan atas usulan Umar bin Khattab karena banyaknya penghafal Al-Qur'an yang gugur dalam Perang Yamamah. Peristiwa ini terjadi pada masa pemerintahan Khalifah ....",
+    options: [
+      "Abu Bakar As-Siddiq",
+      "Umar bin Khattab",
+      "Usman bin Affan",
+      "Ali bin Abi Thalib"
+    ],
+    answer: 0,
+    explanation: "Pengumpulan lembaran Al-Qur'an (kodifikasi awal) dilaksanakan pada masa Khalifah Abu Bakar As-Siddiq yang dipimpin oleh Zaid bin Tsabit."
+  },
+  {
+    no: 19,
+    type: "PG",
+    element: "Sejarah Peradaban Islam",
+    level: "L2",
+    question: "Umar bin Khattab awalnya sangat menentang dakwah Islam, namun hatinya luluh dan memutuskan masuk Islam setelah mendengar lantunan ayat suci Al-Qur'an di rumah adiknya yang bernama ....",
+    options: [
+      "Fatimah binti Khattab",
+      "Aisyah binti Abu Bakar",
+      "Hafsah binti Umar",
+      "Khadijah binti Khuwailid"
+    ],
+    answer: 0,
+    explanation: "Umar bin Khattab tersentuh hatinya saat mendengar bacaan Q.S. Taha di rumah adiknya, Fatimah binti Khattab."
+  },
+  {
+    no: 20,
+    type: "PG",
+    element: "Sejarah Peradaban Islam",
+    level: "L2",
+    question: "Meskipun menjabat sebagai seorang khalifah yang wilayah kekuasaannya sangat luas, Umar bin Khattab tetap mengenakan pakaian sederhana yang bertambal dan memanggul sendiri karung gandum untuk rakyat miskin. Sikap tersebut menunjukkan keteladanan berupa sifat ....",
+    options: [
+      "sombong dan angkuh",
+      "sederhana dan peduli kepada rakyat",
+      "kikir terhadap harta benda",
+      "takut kepada musuh"
+    ],
+    answer: 1,
+    explanation: "Umar bin Khattab terkenal dengan kesederhanaan hidupnya dan kepeduliannya yang tinggi terhadap rakyat kecil."
+  },
+
+  // --- ISIAN SINGKAT (21 - 35) ---
+  {
+    no: 21,
+    type: "Isian",
+    element: "Al-Qur'an dan Hadis",
+    level: "L2",
+    question: "Perhatikan arti ayat berikut: <i>"Dan terhadap orang yang meminta-minta janganlah engkau menghardik(nya)"</i>. Terjemahan tersebut merupakan bunyi Q.S. Ad-Duhā ayat ke-.... (tuliskan angkanya)",
+    fields: [
+      { label: "Ayat ke-", placeholder: "Contoh: 10", answers: ["10", "sepuluh"] }
+    ],
+    explanation: "Ayat ke-10 Q.S. Ad-Duhā (Wa ammas-sā'ila falā tanhar) artinya: 'Dan terhadap orang yang meminta-minta janganlah engkau menghardik(nya)'."
+  },
+  {
+    no: 22,
+    type: "Isian",
+    element: "Al-Qur'an dan Hadis",
+    level: "L1",
+    question: "Dalam ilmu tajwid, hukum bacaan huruf <i>Ra</i> atau lafal <i>Allah</i> yang dibaca tebal dengan mengangkat pangkal lidah disebut bacaan ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["tafkhim", "tafkhīm"] }
+    ],
+    explanation: "Tafkhim artinya menebalkan bunyi huruf saat dibaca."
+  },
+  {
+    no: 23,
+    type: "Isian",
+    element: "Al-Qur'an dan Hadis",
+    level: "L1",
+    question: "Berdasarkan hadis Rasulullah saw. tentang keutamaan memberi hadiah (<i>Tahādū tahābbū</i>), saling memberi hadiah dapat menumbuhkan rasa saling ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["mencintai", "menyayangi", "kasih sayang", "cinta"] }
+    ],
+    explanation: "Artinya: 'Saling memberi hadiahlah kalian, niscaya kalian akan saling mencintai' (H.R. Bukhari)."
+  },
+  {
+    no: 24,
+    type: "Isian",
+    element: "Akidah",
+    level: "L1",
+    question: "Allah Swt. adalah satu-satunya tempat bergantung bagi seluruh makhluk di alam semesta, sedangkan Allah tidak membutuhkan siapa pun. Hal ini sesuai dengan Asmaul Husna ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik Asmaul Husna...", answers: ["as-samad", "assamad", "as samad", "ash-shamad", "ash shamad"] }
+    ],
+    explanation: "As-Samad artinya Maha Dibutuhkan atau tempat bergantung segala sesuatu."
+  },
+  {
+    no: 25,
+    type: "Isian",
+    element: "Akidah",
+    level: "L1",
+    question: "Tuliskan lafal Arab dari Asmaul Husna <b>Al-Wāhid</b> (Yang Maha Tunggal) dengan tepat!",
+    isArabic: true,
+    fields: [
+      { label: "Lafal Arab Al-Wāhid", placeholder: "اَلْوَاحِدُ", answers: ["الواحد", "اَلْوَاحِدُ", "الْوَاحِدُ", "اَلْوَاحِد"] }
+    ],
+    explanation: "Lafal Arab Al-Wāhid ditulis: اَلْوَاحِدُ (Al-Wāhid)."
+  },
+  {
+    no: 26,
+    type: "Isian",
+    element: "Akidah",
+    level: "L1",
+    question: "Kembali ke jalan yang benar dengan menyesali perbuatan dosa yang telah dilakukan serta berjanji tidak akan mengulanginya lagi disebut ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["tobat", "taubat", "tobat nasuha", "taubat nasuha"] }
+    ],
+    explanation: "Tobat artinya kembali kepada ketaatan Allah Swt. dan menyesali perbuatan dosa."
+  },
+  {
+    no: 27,
+    type: "Isian",
+    element: "Akhlak",
+    level: "L2",
+    question: "Apabila kita melakukan kesalahan kepada orang lain, sikap terpuji yang harus segera dilakukan adalah mengakui kesalahan, menyatakan penyesalan, dan meminta ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["maaf", "ampun", "permohonan maaf"] }
+    ],
+    explanation: "Mengakui kesalahan dan meminta maaf adalah ciri pribadi yang berakhlak mulia."
+  },
+  {
+    no: 28,
+    type: "Isian",
+    element: "Fiqih",
+    level: "L1",
+    question: "Makanan yang diperoleh dengan cara yang baik dan diperbolehkan untuk dimakan menurut syariat Islam disebut makanan ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["halal"] }
+    ],
+    explanation: "Makanan halal adalah makanan yang dibolehkan syariat Islam baik dari segi zat maupun cara memperolehnya."
+  },
+  {
+    no: 29,
+    type: "Isian",
+    element: "Fiqih",
+    level: "L2",
+    question: "Saat ujian berlangsung, Budi kesulitan menjawab soal dan berniat menyontek catatan temannya. Sesuai ajaran Islam tentang halal dan haram, tindakan menyontek hukumnya adalah ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["haram", "dilarang", "tidak boleh"] }
+    ],
+    explanation: "Menyontek merupakan perbuatan curang dan menipu yang hukumnya haram dalam Islam."
+  },
+  {
+    no: 30,
+    type: "Isian",
+    element: "Fiqih",
+    level: "L2",
+    question: "Pak Ahmad menyembelih seekor kambing yang sehat dengan membaca basmalah dan memutus saluran napas serta makanannya sesuai syariat Islam. Hukum daging kambing tersebut adalah ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["halal"] }
+    ],
+    explanation: "Hewan ternak yang disembelih sesuai syariat Islam hukumnya halal dikonsumsi."
+  },
+  {
+    no: 31,
+    type: "Isian",
+    element: "Fiqih",
+    level: "L1",
+    question: "Salah satu faktor utama yang menjadi pertimbangan penetapan hukum halal dan haram dalam Islam adalah untuk menjaga keselamatan jiwa, akal, dan .... tubuh manusia.",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["kesehatan", "jasmani", "raga", "badan"] }
+    ],
+    explanation: "Syariat halal dan haram bertujuan menjaga kesehatan tubuh, kesucian jiwa, serta akal manusia."
+  },
+  {
+    no: 32,
+    type: "Isian",
+    element: "Sejarah Peradaban Islam",
+    level: "L1",
+    question: "Abu Bakar As-Siddiq menjabat sebagai khalifah pertama menggantikan Rasulullah saw. selama .... tahun.",
+    fields: [
+      { label: "Lama pemerintahan (tahun)", placeholder: "Contoh: 2", answers: ["2", "dua", "2 tahun", "dua tahun"] }
+    ],
+    explanation: "Khalifah Abu Bakar As-Siddiq memerintah selama 2 tahun (11–13 H / 632–634 M)."
+  },
+  {
+    no: 33,
+    type: "Isian",
+    element: "Sejarah Peradaban Islam",
+    level: "L1",
+    question: "Pada awal masa pemerintahan Khalifah Abu Bakar As-Siddiq, muncul kelompok pembangkang yang menolak membayar zakat serta kelompok orang-orang yang keluar dari Islam atau disebut kaum ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["murtad", "riddah"] }
+    ],
+    explanation: "Kaum murtad (ahlur-riddah) adalah kelompok yang keluar dari Islam dan menolak membayar zakat sepeninggal Rasulullah saw."
+  },
+  {
+    no: 34,
+    type: "Isian",
+    element: "Sejarah Peradaban Islam",
+    level: "L1",
+    question: "Pada masa Khalifah Umar bin Khattab, dibentuk lembaga negara yang bertugas mengelola keuangan dan kekayaan umat Islam yang bernama ....",
+    fields: [
+      { label: "Jawaban", placeholder: "Ketik jawaban...", answers: ["baitul mal", "baitulmal", "baitul maal"] }
+    ],
+    explanation: "Baitul Mal adalah lembaga perbendaharaan dan pengelolaan keuangan negara pada masa Khulafaur Rasyidin."
+  },
+  {
+    no: 35,
+    type: "Isian",
+    element: "Sejarah Peradaban Islam",
+    level: "L2",
+    question: "Karena ketegasannya dalam membedakan antara perkara yang hak (benar) dan yang batil (salah), Umar bin Khattab diberi gelar ....",
+    fields: [
+      { label: "Gelar Umar bin Khattab", placeholder: "Ketik gelar...", answers: ["al-faruq", "alfaruq", "al faruq"] }
+    ],
+    explanation: "Al-Fārūq berarti pembeda antara yang hak (benar) dan yang batil (salah)."
+  },
+
+  // --- URAIAN (36 - 40) ---
+  {
+    no: 36,
+    type: "Uraian",
+    element: "Al-Qur'an dan Hadis",
+    level: "L3",
+    question: "Q.S. Ad-Duhā mengajarkan banyak akhlak mulia dalam kehidupan bermasyarakat. Jelaskan <b>tiga (3)</b> sikap terpuji sesuai pesan pokok Q.S. Ad-Duhā yang dapat kamu terapkan dalam kehidupan sehari-hari!",
+    fields: [
+      { label: "Sikap Terpuji 1", placeholder: "Tuliskan sikap pertama...", keywords: ["yatim", "sayang", "menyantuni", "menolong"] },
+      { label: "Sikap Terpuji 2", placeholder: "Tuliskan sikap kedua...", keywords: ["minta", "sedekah", "membantu", "hardik", "santun"] },
+      { label: "Sikap Terpuji 3", placeholder: "Tuliskan sikap ketiga...", keywords: ["syukur", "nikmat", "optimis", "ibadah"] }
+    ],
+    modelAnswer: "1) Menyayangi dan tidak berbuat sewenang-wenang kepada anak yatim. 2) Tidak menghardik orang yang meminta-minta (membantu sesuai kemampuan dengan santun). 3) Senantiasa mensyukuri segala nikmat pemberian Allah Swt."
+  },
+  {
+    no: 37,
+    type: "Uraian",
+    element: "Akidah",
+    level: "L3",
+    question: "Jelaskan makna dari keempat Asmaul Husna berikut: <b>Al-Ghaffār</b>, <b>Al-‘Afuw</b>, <b>Al-Wāhid</b>, dan <b>As-Samad</b>!",
+    fields: [
+      { label: "1. Makna Al-Ghaffār", placeholder: "Jelaskan arti Al-Ghaffār...", keywords: ["ampun", "pengampun", "dosa"] },
+      { label: "2. Makna Al-‘Afuw", placeholder: "Jelaskan arti Al-‘Afuw...", keywords: ["maaf", "pemaaf", "hapus"] },
+      { label: "3. Makna Al-Wāhid", placeholder: "Jelaskan arti Al-Wāhid...", keywords: ["tunggal", "esa", "satu"] },
+      { label: "4. Makna As-Samad", placeholder: "Jelaskan arti As-Samad...", keywords: ["butuh", "dibutuhkan", "bergantung", "tempat"] }
+    ],
+    modelAnswer: "1) Al-Ghaffār: Allah Maha Pengampun. 2) Al-‘Afuw: Allah Maha Pemaaf. 3) Al-Wāhid: Allah Maha Tunggal / Maha Esa. 4) As-Samad: Allah Maha Dibutuhkan (tempat bergantung seluruh makhluk)."
+  },
+  {
+    no: 38,
+    type: "Uraian",
+    element: "Akhlak",
+    level: "L3",
+    question: "Setiap manusia pasti pernah berbuat salah, baik kepada Allah Swt. maupun kepada sesama manusia. Jelaskan <b>cara bertobat kepada Allah Swt.</b> dan <b>cara meminta maaf kepada sesama manusia</b> dengan benar!",
+    fields: [
+      { label: "1. Cara bertobat kepada Allah Swt.", placeholder: "Jelaskan langkah bertobat...", keywords: ["menyesal", "istighfar", "berhenti", "janji", "ulangi"] },
+      { label: "2. Cara meminta maaf kepada sesama manusia", placeholder: "Jelaskan adab meminta maaf...", keywords: ["temui", "akui", "maaf", "tulus", "ikhlas", "ganti"] }
+    ],
+    modelAnswer: "1) Cara bertobat kepada Allah Swt.: menyesali dosa dengan sungguh-sungguh, memohon ampun (istighfar), meninggalkan perbuatan dosa, dan berjanji tidak mengulanginya lagi. 2) Cara meminta maaf kepada sesama manusia: menemui orang yang bersangkutan dengan rendah hati, mengakui kesalahan secara jujur, meminta maaf dengan tulus, dan mengembalikan haknya jika ada yang dirugikan."
+  },
+  {
+    no: 39,
+    type: "Uraian",
+    element: "Fiqih",
+    level: "L2",
+    question: "Umat Islam wajib memperhatikan kehalalan makanan, minuman, dan perbuatannya. Sebutkan dan jelaskan <b>tiga (3) dasar hukum</b> yang menjadi pedoman dalam menentukan halal dan haram menurut ajaran Islam!",
+    fields: [
+      { label: "Dasar Hukum 1", placeholder: "Tuliskan dasar hukum pertama...", keywords: ["quran", "qur'an", "kitab"] },
+      { label: "Dasar Hukum 2", placeholder: "Tuliskan dasar hukum kedua...", keywords: ["hadis", "hadits", "sunah", "sunnah", "nabi"] },
+      { label: "Dasar Hukum 3", placeholder: "Tuliskan dasar hukum ketiga...", keywords: ["ijtihad", "ijma", "qiyas", "ulama", "mui"] }
+    ],
+    modelAnswer: "1) Al-Qur'an: firman Allah Swt. sebagai sumber hukum utama yang menjelaskan ketentuan halal dan haram. 2) Hadis / Sunnah: perkataan, perbuatan, dan ketetapan Nabi Muhammad saw. yang merinci hukum halal dan haram. 3) Ijtihad para ulama (seperti fatwa MUI): penetapan hukum terhadap persoalan baru berdasarkan Al-Qur'an dan Hadis."
+  },
+  {
+    no: 40,
+    type: "Uraian",
+    element: "Sejarah Peradaban Islam",
+    level: "L3",
+    question: "Khalifah Umar bin Khattab dikenal sebagai pemimpin yang adil, cerdas, dan berjasa besar bagi kemajuan peradaban Islam. Sebutkan dan jelaskan <b>tiga (3) jasa besar</b> Khalifah Umar bin Khattab selama memimpin umat Islam!",
+    fields: [
+      { label: "Jasa Besar 1", placeholder: "Tuliskan jasa pertama...", keywords: ["kalender", "hijriah", "hijriyah", "tahun"] },
+      { label: "Jasa Besar 2", placeholder: "Tuliskan jasa kedua...", keywords: ["baitul", "mal", "keuangan", "pajak", "administrasi"] },
+      { label: "Jasa Besar 3", placeholder: "Tuliskan jasa ketiga...", keywords: ["wilayah", "islam", "perluasan", "dakwah", "masjid"] }
+    ],
+    modelAnswer: "1) Menetapkan kalender Hijriah sebagai penanggalan resmi umat Islam. 2) Mendirikan Baitul Mal dan menata administrasi pemerintahan serta keuangan negara. 3) Memperluas wilayah dakwah Islam hingga ke Syam, Persia, dan Mesir dengan penuh keadilan."
+  }
+];
+
+// ================= STATE APLIKASI =================
+let currentIndex = 0;
+let userAnswers = new Array(questions.length).fill(null);
+let isChecked = new Array(questions.length).fill(false);
+let isCorrectArr = new Array(questions.length).fill(null);
+let totalSeconds = 120 * 60; // 120 menit
+let timerInterval = null;
+let studentName = "";
+let studentClass = "";
+let isSubmitted = false;
+
+function startQuiz() {
+  const nameInput = document.getElementById('student-name').value.trim();
+  const classInput = document.getElementById('student-class').value.trim();
+
+  if (!nameInput) {
+    alert("Silakan isi Nama Lengkap terlebih dahulu ya!");
+    document.getElementById('student-name').focus();
+    return;
+  }
+  if (!classInput) {
+    alert("Silakan isi Kelas terlebih dahulu ya!");
+    document.getElementById('student-class').focus();
+    return;
+  }
+
+  initAudio();
+  studentName = nameInput;
+  studentClass = classInput;
+
+  document.getElementById('display-name').textContent = studentName;
+  document.getElementById('display-class').textContent = "Kelas : " + studentClass;
+
+  document.getElementById('start-screen').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.remove('hidden');
+  document.getElementById('bottom-nav').classList.add('show');
+
+  buildQuestionMap();
+  renderQuestion();
+  startTimer();
+}
+
+function startTimer() {
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    totalSeconds--;
+    updateTimerDisplay();
+    if (totalSeconds <= 0) {
+      clearInterval(timerInterval);
+      alert("Waktu 120 menit telah habis! Jawaban akan otomatis dikumpulkan.");
+      submitQuiz();
+    }
+  }, 1000);
+}
+
+function updateTimerDisplay() {
+  const hrs = Math.floor(totalSeconds / 3600);
+  const mins = Math.floor((totalSeconds % 3600) / 60);
+  const secs = totalSeconds % 60;
+  const formatted =
+    String(hrs).padStart(2, '0') + ":" +
+    String(mins).padStart(2, '0') + ":" +
+    String(secs).padStart(2, '0');
+  document.getElementById('timer-text').textContent = formatted;
+
+  const box = document.getElementById('timer-box');
+  if (totalSeconds <= 300) {
+    box.classList.add('warning');
+  } else {
+    box.classList.remove('warning');
+  }
+}
+
+function buildQuestionMap() {
+  const map = document.getElementById('question-map');
+  map.innerHTML = "";
+  questions.forEach((q, idx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'q-num-btn';
+    btn.textContent = q.no;
+    btn.onclick = () => {
+      currentIndex = idx;
+      renderQuestion();
+    };
+    map.appendChild(btn);
+  });
+}
+
+function updateQuestionMap() {
+  const btns = document.querySelectorAll('.q-num-btn');
+  let answeredCount = 0;
+
+  btns.forEach((btn, idx) => {
+    btn.className = 'q-num-btn';
+    if (idx === currentIndex) btn.classList.add('active');
+
+    const ans = userAnswers[idx];
+    const hasAns = ans !== null && (typeof ans === 'number' || (Array.isArray(ans) && ans.some(v => v.trim() !== "")));
+    if (hasAns) answeredCount++;
+
+    if (isChecked[idx]) {
+      btn.classList.add(isCorrectArr[idx] ? 'answered-correct' : 'answered-wrong');
+    } else if (hasAns) {
+      btn.classList.add('answered-filled');
+    }
+  });
+
+  document.getElementById('answered-count').textContent = `Terjawab: ${answeredCount}/${questions.length}`;
+  document.getElementById('progress-label').textContent = `Soal ${currentIndex + 1} dari ${questions.length}`;
+  document.getElementById('progress-fill').style.width = `${((currentIndex + 1) / questions.length) * 100}%`;
+}
+
+function toggleQuestionMap() {
+  document.getElementById('question-map').classList.toggle('open');
+}
+
+function renderQuestion() {
+  const q = questions[currentIndex];
+  const tagsEl = document.getElementById('q-tags');
+  const contentEl = document.getElementById('q-content');
+  const feedbackEl = document.getElementById('feedback-banner');
+
+  tagsEl.innerHTML = `
+    <span class="tag tag-num">No. ${q.no}</span>
+    <span class="tag tag-type">${q.type === 'PG' ? 'Pilihan Ganda' : q.type}</span>
+    <span class="tag tag-elem">${q.element}</span>
+    <span class="tag tag-level">Level ${q.level}</span>
+  `;
+
+  let html = `<div class="question-text">${q.question}</div>`;
+
+  if (q.type === 'PG') {
+    const letters = ['A', 'B', 'C', 'D'];
+    html += `<div class="options-list">`;
+    q.options.forEach((opt, idx) => {
+      let cls = 'option-btn';
+      if (isChecked[currentIndex]) {
+        if (idx === q.answer) cls += ' correct';
+        else if (userAnswers[currentIndex] === idx && idx !== q.answer) cls += ' wrong';
+      } else if (userAnswers[currentIndex] === idx) {
+        cls += ' selected';
+      }
+      html += `
+        <button type="button" class="${cls}" onclick="selectPG(${idx})">
+          <span class="option-letter">${letters[idx]}</span>
+          <span>${opt}</span>
+        </button>
+      `;
+    });
+    html += `</div>`;
+  } else {
+    // Isian atau Uraian
+    const currentVals = Array.isArray(userAnswers[currentIndex])
+      ? userAnswers[currentIndex]
+      : new Array(q.fields.length).fill("");
+
+    html += `<div class="input-section">`;
+    q.fields.forEach((field, fIdx) => {
+      html += `<div class="sub-input-group">`;
+      html += `<label class="sub-input-label">${field.label} :</label>`;
+      if (q.type === 'Isian') {
+        const arabClass = q.isArabic ? 'arabic-input' : '';
+        html += `<input type="text" id="field-${fIdx}" class="text-answer-input ${arabClass}" value="${escapeHtml(currentVals[fIdx])}" placeholder="${field.placeholder}" oninput="saveTextInput(${fIdx}, this.value)">`;
+        if (q.isArabic) {
+          const arabChars = ['ا', 'ل', 'و', 'ح', 'د', 'َ', 'ُ', 'ِ', 'ْ'];
+          html += `<div class="arabic-keyboard">`;
+          arabChars.forEach(ch => {
+            html += `<button type="button" class="arab-key" onclick="insertArabChar(${fIdx}, '${ch}')">${ch}</button>`;
+          });
+          html += `</div>`;
+        }
+      } else {
+        html += `<textarea id="field-${fIdx}" class="essay-answer-input" placeholder="${field.placeholder}" oninput="saveTextInput(${fIdx}, this.value)">${escapeHtml(currentVals[fIdx])}</textarea>`;
+      }
+      html += `</div>`;
+    });
+
+    html += `<button type="button" class="btn btn-check-answer" onclick="checkTextAnswer()">🔍 Periksa Jawaban</button>`;
+    html += `</div>`;
+  }
+
+  contentEl.innerHTML = html;
+
+  // Tampilkan feedback jika sudah diperiksa
+  if (isChecked[currentIndex]) {
+    showFeedback(isCorrectArr[currentIndex], q);
+  } else {
+    feedbackEl.className = 'feedback-banner';
+  }
+
+  // Atur tombol navigasi
+  document.getElementById('btn-prev').disabled = currentIndex === 0;
+  document.getElementById('btn-prev').style.opacity = currentIndex === 0 ? '0.5' : '1';
+  document.getElementById('btn-next').textContent = currentIndex === questions.length - 1 ? 'Selesai ✅' : 'Berikutnya ➡️';
+
+  updateQuestionMap();
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function insertArabChar(fieldIdx, ch) {
+  const input = document.getElementById(`field-${fieldIdx}`);
+  if (!input) return;
+  input.value += ch;
+  saveTextInput(fieldIdx, input.value);
+  input.focus();
+}
+
+function selectPG(optionIdx) {
+  const q = questions[currentIndex];
+  userAnswers[currentIndex] = optionIdx;
+  const correct = optionIdx === q.answer;
+  isChecked[currentIndex] = true;
+  isCorrectArr[currentIndex] = correct;
+
+  if (correct) {
+    playCorrectSound();
+  } else {
+    playWrongSound();
+  }
+
+  renderQuestion();
+}
+
+function saveTextInput(fieldIdx, val) {
+  const q = questions[currentIndex];
+  if (!Array.isArray(userAnswers[currentIndex])) {
+    userAnswers[currentIndex] = new Array(q.fields.length).fill("");
+  }
+  userAnswers[currentIndex][fieldIdx] = val;
+  updateQuestionMap();
+}
+
+function normalizeStr(str) {
+  return String(str || "")
+    .toLowerCase()
+    .replace(/[ً-ٟ]/g, "") // hapus harakat untuk pencocokan fleksibel
+    .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()'’"“”]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function evaluateTextQuestion(q, ansArr) {
+  if (!Array.isArray(ansArr) || ansArr.every(v => v.trim() === "")) {
+    return false;
+  }
+
+  if (q.type === 'Isian') {
+    return q.fields.every((field, idx) => {
+      const userNorm = normalizeStr(ansArr[idx]);
+      if (!userNorm) return false;
+      return field.answers.some(valid => {
+        const validNorm = normalizeStr(valid);
+        return userNorm === validNorm || userNorm.includes(validNorm);
+      });
+    });
+  } else {
+    // Uraian: periksa minimal setiap poin terisi dan mengandung kata kunci relevan
+    let matchedFields = 0;
+    q.fields.forEach((field, idx) => {
+      const userNorm = normalizeStr(ansArr[idx]);
+      if (userNorm.length >= 4 && field.keywords.some(kw => userNorm.includes(normalizeStr(kw)))) {
+        matchedFields++;
+      }
+    });
+    return matchedFields >= Math.ceil(q.fields.length * 0.6);
+  }
+}
+
+function checkTextAnswer() {
+  const q = questions[currentIndex];
+  const ansArr = userAnswers[currentIndex];
+  if (!Array.isArray(ansArr) || ansArr.every(v => v.trim() === "")) {
+    alert("Silakan ketik jawabanmu pada kolom yang tersedia terlebih dahulu!");
+    return;
+  }
+
+  const correct = evaluateTextQuestion(q, ansArr);
+  isChecked[currentIndex] = true;
+  isCorrectArr[currentIndex] = correct;
+
+  if (correct) {
+    playCorrectSound();
+  } else {
+    playWrongSound();
+  }
+
+  showFeedback(correct, q);
+  updateQuestionMap();
+}
+
+function showFeedback(isCorrect, q) {
+  const banner = document.getElementById('feedback-banner');
+  const title = document.getElementById('feedback-title');
+  const detail = document.getElementById('feedback-detail');
+
+  banner.className = 'feedback-banner show ' + (isCorrect ? 'is-correct' : 'is-wrong');
+  if (isCorrect) {
+    title.innerHTML = '🎉 JAWABAN BENAR!';
+  } else {
+    title.innerHTML = '❌ JAWABAN SALAH!';
+  }
+
+  let info = q.explanation || q.modelAnswer || "";
+  if (!isCorrect && q.type === 'Isian') {
+    info = `Kunci jawaban: <b>${q.fields.map(f => f.answers[0]).join(', ')}</b>. ` + info;
+  } else if (!isCorrect && q.type === 'Uraian') {
+    info = `Contoh jawaban tepat: ${q.modelAnswer}`;
+  }
+  detail.innerHTML = info;
+}
+
+function prevQuestion() {
+  if (currentIndex > 0) {
+    currentIndex--;
+    renderQuestion();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
+function nextQuestion() {
+  if (currentIndex < questions.length - 1) {
+    currentIndex++;
+    renderQuestion();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  } else {
+    openConfirmModal();
+  }
+}
+
+function openConfirmModal() {
+  let unanswered = 0;
+  questions.forEach((q, idx) => {
+    const ans = userAnswers[idx];
+    const hasAns = ans !== null && (typeof ans === 'number' || (Array.isArray(ans) && ans.some(v => v.trim() !== "")));
+    if (!hasAns) unanswered++;
+  });
+
+  const infoEl = document.getElementById('modal-unanswered-info');
+  if (unanswered > 0) {
+    infoEl.innerHTML = `Masih ada <b>${unanswered} soal</b> yang belum diisi. Periksa kembali atau lanjutkan mengumpulkan?`;
+  } else {
+    infoEl.textContent = "Semua 40 soal sudah kamu isi dengan baik!";
+  }
+
+  document.getElementById('confirm-modal').classList.add('show');
+}
+
+function closeConfirmModal() {
+  document.getElementById('confirm-modal').classList.remove('show');
+}
+
+function submitQuiz() {
+  closeConfirmModal();
+  if (timerInterval) clearInterval(timerInterval);
+  isSubmitted = true;
+
+  let totalBenar = 0;
+  let totalSalah = 0;
+
+  questions.forEach((q, idx) => {
+    let correct = false;
+    if (q.type === 'PG') {
+      correct = userAnswers[idx] === q.answer;
+    } else {
+      correct = evaluateTextQuestion(q, userAnswers[idx]);
+    }
+    isCorrectArr[idx] = correct;
+    if (correct) totalBenar++;
+    else totalSalah++;
+  });
+
+  const nilaiAkhir = Math.round((totalBenar / questions.length) * 100);
+
+  document.getElementById('quiz-screen').classList.add('hidden');
+  document.getElementById('bottom-nav').classList.remove('show');
+  document.getElementById('result-screen').classList.remove('hidden');
+
+  document.getElementById('result-student-name').textContent = studentName;
+  document.getElementById('result-student-class').textContent = "Kelas : " + studentClass;
+  document.getElementById('final-score').textContent = nilaiAkhir;
+  document.getElementById('stat-benar').textContent = totalBenar;
+  document.getElementById('stat-salah').textContent = totalSalah;
+
+  let predikat = "";
+  if (nilaiAkhir >= 90) predikat = "Mumtaz! Luar Biasa Hebat! 🌟🏆";
+  else if (nilaiAkhir >= 75) predikat = "Bagus Sekali! Terus Pertahankan! 👏✨";
+  else if (nilaiAkhir >= 60) predikat = "Cukup Baik! Ayo Belajar Lebih Giat Lagi! 💪📚";
+  else predikat = "Tetap Semangat! Mari Ulangi Latihannya! 🌱🤲";
+  document.getElementById('result-predicate').textContent = predikat;
+
+  if (nilaiAkhir >= 75) playCorrectSound();
+
+  buildReviewList();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function buildReviewList() {
+  const container = document.getElementById('review-container');
+  container.innerHTML = "";
+  const letters = ['A', 'B', 'C', 'D'];
+
+  questions.forEach((q, idx) => {
+    const ok = isCorrectArr[idx];
+    let userAnsText = "<i>Tidak dijawab</i>";
+    let keyText = "";
+
+    if (q.type === 'PG') {
+      if (typeof userAnswers[idx] === 'number') {
+        userAnsText = `${letters[userAnswers[idx]]}. ${q.options[userAnswers[idx]]}`;
+      }
+      keyText = `${letters[q.answer]}. ${q.options[q.answer]}`;
+    } else {
+      if (Array.isArray(userAnswers[idx]) && userAnswers[idx].some(v => v.trim() !== "")) {
+        userAnsText = userAnswers[idx].map((v, i) => `(${i+1}) ${escapeHtml(v || '-')}`).join(' | ');
+      }
+      keyText = q.type === 'Isian'
+        ? q.fields.map(f => f.answers[0]).join(', ')
+        : q.modelAnswer;
+    }
+
+    const div = document.createElement('div');
+    div.className = `review-item ${ok ? 'ok' : 'no'}`;
+    div.innerHTML = `
+      <div style="font-weight:900; margin-bottom:4px;">
+        Soal ${q.no} (${q.type}) — ${ok ? '✅ BENAR' : '❌ SALAH'}
+      </div>
+      <div style="margin-bottom:6px;">${q.question}</div>
+      <div><b>Jawabanmu:</b> ${userAnsText}</div>
+      <div><b>Kunci / Pembahasan:</b> ${keyText}</div>
+    `;
+    container.appendChild(div);
+  });
+}
+
+function toggleReview() {
+  document.getElementById('review-container').classList.toggle('hidden');
+}
+
+function restartQuiz() {
+  currentIndex = 0;
+  userAnswers = new Array(questions.length).fill(null);
+  isChecked = new Array(questions.length).fill(false);
+  isCorrectArr = new Array(questions.length).fill(null);
+  totalSeconds = 120 * 60;
+  isSubmitted = false;
+
+  document.getElementById('result-screen').classList.add('hidden');
+  document.getElementById('review-container').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.remove('hidden');
+  document.getElementById('bottom-nav').classList.add('show');
+
+  buildQuestionMap();
+  renderQuestion();
+  startTimer();
+}
+</script>
+</body>
+</html>
